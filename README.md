@@ -29,32 +29,14 @@ object Shyngys {
 
 ### `> ls ~/projects`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🥡 <a href="https://github.com/kaashyyn/sarqyt-app">Sarqyt</a></h4>
-      <sub>Food-rescue marketplace for Kazakhstan. One Kotlin codebase for Android, iOS and Web, Ktor server, PostgreSQL, Kaspi QR payments.</sub>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,postgres,docker&theme=dark"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔗 <a href="https://github.com/kaashyyn/wectas">Wectas</a></h4>
-      <sub>Product provenance on the blockchain: digital passports that let buyers in Kazakhstan check where a product really came from.</sub>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=js,html,css,nodejs&theme=dark"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚖️ <a href="https://github.com/kaashyyn/kz-legal-skills">kz-legal-skills</a></h4>
-      <sub>AI agent skills for legal review under Kazakhstan law: personal data, advertising, consumer rights. Works with Claude Code and Codex.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚽ <a href="https://github.com/kaashyyn/pitch-shift-3d">pitch-shift-3d</a></h4>
-      <sub>11-a-side football in the browser on three.js, with online rooms over WebRTC.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://sarqytapp.com"><img src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/cards/sarqyt.svg" width="49%" alt="Sarqyt"/></a>
+  <a href="https://github.com/kaashyyn/wectas"><img src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/cards/wectas.svg" width="49%" alt="Wectas"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/kaashyyn/kz-legal-skills"><img src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/cards/kz-legal-skills.svg" width="49%" alt="kz-legal-skills"/></a>
+  <a href="https://github.com/kaashyyn/pitch-shift-3d"><img src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/cards/pitch-shift-3d.svg" width="49%" alt="pitch-shift-3d"/></a>
+</p>
 
 ### `> stack`
 
