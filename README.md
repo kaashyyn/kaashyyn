@@ -65,13 +65,17 @@ object Shyngys {
 ### `> git log --stats`
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaashyyn&theme=github_dark"/>
+  <img height="170" src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/profile-summary-card-output/github_dark/3-stats.svg"/>
   <img height="170" src="https://streak-stats.demolab.com?user=kaashyyn&hide_border=true&background=0d1117&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d"/>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaashyyn&theme=github_dark"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kaashyyn&theme=github_dark&utcOffset=5"/>
+  <img height="170" src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
+  <img height="170" src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/main/profile-summary-card-output/github_dark/4-productive-time.svg"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/kaashyyn/kaashyyn/output/snake.svg" alt="snake eating contributions"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,50:161b22,100:0d1117&height=110&section=footer" width="100%"/>
