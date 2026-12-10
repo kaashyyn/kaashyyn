@@ -65,12 +65,13 @@ object Shyngys {
 ### `> git log --stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaashyyn&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&include_all_commits=true&count_private=true&rank_icon=github"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=kaashyyn&hide_border=true&background=0d1117&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaashyyn&theme=github_dark"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=kaashyyn&hide_border=true&background=0d1117&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kaashyyn&bg_color=0d1117&color=8b949e&line=e6edf3&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Contributions"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaashyyn&theme=github_dark"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kaashyyn&theme=github_dark&utcOffset=5"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,50:161b22,100:0d1117&height=110&section=footer" width="100%"/>
