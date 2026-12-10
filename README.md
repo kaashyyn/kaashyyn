@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/kaashyyn">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=E6EDF3&center=true&vCenter=true&width=600&lines=Building+products+from+Almaty+%F0%9F%87%B0%F0%9F%87%BF;Kotlin+Multiplatform+%C2%B7+TypeScript+%C2%B7+Python;Shipping+Sarqyt+%26+Vecta" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=E6EDF3&center=true&vCenter=true&width=600&lines=Building+products+from+Almaty+%F0%9F%87%B0%F0%9F%87%BF;Kotlin+Multiplatform+%C2%B7+TypeScript+%C2%B7+Python;Shipping+Sarqyt+%F0%9F%A5%A1" alt="typing"/>
   </a>
 </p>
 
@@ -23,7 +23,7 @@ object Shyngys {
     val location = "Almaty, Kazakhstan"
     val study    = "Narxoz University"
     val focus    = listOf("Kotlin Multiplatform", "Web", "Data pipelines", "ML")
-    val building = listOf("Sarqyt", "Vecta")
+    val building = listOf("Sarqyt")
 }
 ```
 
@@ -38,10 +38,10 @@ object Shyngys {
       <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,swift,postgres,docker&theme=dark"/>
     </td>
     <td width="50%" valign="top">
-      <h4>📊 Vecta <sub>(private)</sub></h4>
-      <sub>Influencer analytics for the CIS market: Instagram, TikTok, Threads. Next.js + FastAPI, ETL from BigQuery through DuckDB into PostgreSQL.</sub>
+      <h4>🔗 <a href="https://github.com/kaashyyn/wectas">Wectas</a></h4>
+      <sub>Product provenance on the blockchain: digital passports that let buyers in Kazakhstan check where a product really came from.</sub>
       <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,fastapi,py,gcp&theme=dark"/>
+      <img src="https://skillicons.dev/icons?i=js,html,css,nodejs&theme=dark"/>
     </td>
   </tr>
   <tr>
